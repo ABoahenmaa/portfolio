@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- <link rel="stylesheet" href="mediaqueries.css">  // media queries are now in style.css -->
+</head>
+<body>
+    <nav id="desktop-nav">
+        <div class="logo">Emmanuella B. Owusu</div>
+        <div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a> </li>
+                <li><a href="#experience">Experience</a> </li>
+                <li><a href="#projects">Projects</a> </li>
+                <li><a href="#contacts">Contact</a> </li>
+            </ul>
+        </div>
+    </nav>
+    <nav id="hamburger-nav">
+        <div class="logo">Emmanuella B. Owusu </div>
+        <div class="hamburger-menu">
+            <div class="hamburger-icon" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="menu-links">
+            <li><a href="#about" onclick="toggleMenu()">About</a> </li>
+            <li><a href="#experience" onclick="toggleMenu()">Experience</a> </li>
+            <li><a href="#projects" onclick="toggleMenu()">Projects</a> </li>
+            <li><a href="#contacts" onclick="toggleMenu()">Contact</a> </li>
+          </div>
+        </div>
+    </nav>
+
+    <section id="profile" class="fade-in-element">
+        <div class="section__pic-container">
+           <img src="./assets/me.jpg"
+            alt="Emmanuella B. Owusu profile picture" 
+            class="you"
+            />
+        </div>
+        <div class="section__text">
+          <p class="section__text__p1">Hello, I'm</p>
+          <h1 class="title">Emmanuella B. Owusu</h1>
+          <p class="section__text__p2">Computer Science Student</p>
+          <div class="btn-container">
+            <button class="btn btn-color-2" onclick="window.open('./assets/Resume  .pdf')">
+                Download CV
+            </button>
+            <button class="btn btn-color-1" onclick="location.href='./#contacts'">
+                Contact Info
+            </button>
+          </div>
+          <div id="socials-container">
+              <img src="./assets/L logo.png"
+               alt="My Linkedin profile" 
+               class="icon" 
+               onclick="location.href='https://www.linkedin.com/in/emmanuella-owusu-0345b8264'" />
+              <img src="./assets/G logo.png" 
+              alt="My Github profile" 
+              class="icon" 
+              onclick="location.href='https://github.com/ABoahenmaa'" />
+          </div>
+        </div>
+    </section>
+
+    <section id="about" class="fade-in-element">
+        <div>
+            <h1 class="title">About Me</h1>
+            <div class="text-container">
+                <p style="margin-top: 5px; font-size: 18px;">
+                I’m Emmanuella Boahenmaa Owusu, 
+                a Computer Science student and creative marketer passionate 
+                about using design, content, and technology to drive growth.
+                <br><br>
+                With hands-on experience in digital marketing, social media management, 
+                and frontend development,I create strategies and stories that 
+                not only engage audiences but also inspire young people to succeed in tech.
+                <br><br>
+                Through my platforms, I share insights on AI, tech events, and 
+                student life, positioning myself as both a digital storyteller 
+                and future-ready tech professional.
+                </p>
+            </div>
+        </div>
+        <div class="section__pic-container" style="margin-left: auto; margin-top: auto; margin-bottom: auto;">
+            <img src="./assets/me.jpg" alt="Emmanuella B. Owusu profile picture" class="you" />
+        </div>
+    </section>
+
+    <!--Experience section-->
+    <section id="experience" class="fade-in-element">
+        <p class="section__text__p1">Explore My</p>
+        <h1 class="title">Experience</h1>
+        <div class="experience-details-container">
+            <div class="experience-timeline">
+                <!-- Experience Item 1 -->
+                <div class="timeline-item fade-in-element">
+                    <div class="timeline-item-dot"></div>
+                    <div class="timeline-item-content">
+                        <h3>Digital Marketing Intern</h3>
+                        <h4>iMedic Data Systems Co. LTD</h4>
+                        <span class="duration">Aug 2024 – Nov 2024</span>
+                        <ul>
+                            <li>Increased Instagram followers organically from 93 to 183</li>
+                            <li>Created marketing and sales reports</li>
+                            <li>Sparked an interest in UI/UX design</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Experience Item 2 -->
+                <div class="timeline-item fade-in-element">
+                    <div class="timeline-item-dot"></div>
+                    <div class="timeline-item-content">
+                        <h3>Social Media Manager & Volunteer</h3>
+                        <h4>Education and Aspirations</h4>
+                        <span class="duration">2023 – Present</span>
+                        <ul>
+                            <li>Managed the “educateinspires” social media page</li>
+                            <li>Organized and covered events like the International Day of Women and Girls in STEM</li>
+                            <li>Created content to inspire girls in STEM</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Experience Item 3 -->
+                <div class="timeline-item fade-in-element">
+                    <div class="timeline-item-dot"></div>
+                    <div class="timeline-item-content">
+                        <h3>Volunteer</h3>
+                        <h4>Child-In-Tech</h4>
+                        <span class="duration">2024</span>
+                        <ul>
+                            <li>Supported outreach programs promoting STEM among children</li>
+                            <li>Assisted with teaching the kids tech.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Experience Item 4 -->
+                <div class="timeline-item fade-in-element">
+                    <div class="timeline-item-dot"></div>
+                    <div class="timeline-item-content">
+                        <h3>Social Media Manager</h3>
+                        <h4>Trends Hub</h4>
+                        <span class="duration">Dec 2024</span>
+                        <ul>
+                            <li>Developed a 30-day content plan for TikTok and Instagram</li>
+                            <li>Focused on increasing app usage and engagement</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Experience Item 5 -->
+                <div class="timeline-item fade-in-element">
+                    <div class="timeline-item-dot"></div>
+                    <div class="timeline-item-content">
+                        <h3>Marketing Lead</h3>
+                        <h4>Veritrack</h4>
+                        <span class="duration">2025</span>
+                        <ul>
+                            <li>Led marketing efforts for an employee tracking system</li>
+                            <li>Built brand awareness and managed outreach campaigns</li>
+                            <li>Collaborated with a team to refine the platform’s positioning</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Experience Item 6 -->
+                <div class="timeline-item fade-in-element">
+                    <div class="timeline-item-dot"></div>
+                    <div class="timeline-item-content">
+                        <h3>Volunteer</h3>
+                        <h4>TEDxGCTU</h4>
+                        <span class="duration">2023 – 2025</span>
+                        <ul>
+                            <li>Served as Social Media Lead (2025), managing content and engagement</li>
+                            <li>Contributed to Graphic Design (2023), creating visuals and event graphics</li>
+                            <li>Helped amplify TEDx messaging and online presence</li>
+                        </ul>
+                    </div>
+                </div>
+
+                 <!-- Experience Item 7 -->
+                 <div class="timeline-item fade-in-element">
+                    <div class="timeline-item-dot"></div>
+                    <div class="timeline-item-content">
+                        <h3>UI/UX Designer, Developer & Creator</h3>
+                        <h4>Independent Projects</h4>
+                        <span class="duration">2024 – Present</span>
+                        <ul>
+                            <li>Designed and built: Quiz App, Login Forms, Personal Website, 1st Class Assured UI, KCC App UI</li>
+                            <li>Built a growing TikTok presence, creating educational and inspiring content about tech, AI, and design</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--PROJECTS SECTION -->
+    <section id="projects" class="fade-in-element">
+        <p class="section__text__p1">Browse My Recent</p>
+        <h1 class="title">Projects</h1>
+        <div class="project-details-container">
+            <!-- Project 1 -->
+            <div class="project-card fade-in-element">
+                <h3 class="project-title"><a href="https://www.figma.com/design/qUFaYDSE39N1lHync6Qa1N/1st-Class-assured?t=mtqiVNyLjqX9YELC-0">1st Class Assured UI</h3></a>
+                <p class="project-description">Designed the user interface for an AI-powered Telegram learning platform, focusing on a personalized, intuitive experience for students.</p>
+                <p class="project-tools">Tools: Figma</p>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card fade-in-element">
+                <h3 class="project-title"><a href="https://www.figma.com/design/osnfgZS2x4eKW4Wrzu0F2t/KCC-App?t=SzY3zsTzfLVUKBfv-0">KCC App UI</h3></a> App UI</h3>
+                <p class="project-description">Designed a clean, student-focused app interface, prioritizing accessibility, usability, and simplicity.</p>
+                <p class="project-tools">Tools: Figma</p>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card fade-in-element">
+                <h3 class="project-title"><a href="file:///C:/Users/Bluewave/Desktop/Projects/quiz/quiz.html">Quiz Site</h3></a> 
+                <p class="project-description">Built an interactive quiz interface using HTML, CSS, and JavaScript, including question navigation, progress tracking, and instant feedback.</p>
+                <p class="project-tools">Tools: HTML, CSS, JavaScript</p>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="project-card fade-in-element">
+                <h3 class="project-title"><a href="http://127.0.0.1:5500/Portfolio-main/index.html#about">Personal Website</a></h3>
+                <p class="project-description">Designed and developed my personal portfolio to showcase my skills and experience, highlighting my projects, design work, and tech interests.</p>
+                <p class="project-tools">Tools: HTML, CSS, JavaScript</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW CONTACT SECTION -->
+    <section id="contacts" class="fade-in-element">
+        <p class="section__text__p1">Get in Touch</p>
+        <h1 class="title">Contact Me</h1>
+        <p class="intro-text">Let’s connect! I’d love to collaborate, talk tech, or discuss creative projects.</p>
+
+        <div class="contact-info-upper-container">
+            <div class="contact-info-container">
+                <img src="./assets/E logo.png" alt="Email icon" class="icon contact-icon">
+                <p><a href="mailto:workella04@gmail.com">workella04@gmail.com</a></p>
+            </div>
+            <div class="contact-info-container">
+                <img src="./assets/L logo.png" alt="LinkedIn icon" class="icon contact-icon">
+                <p><a href="https://www.linkedin.com/in/emmanuella-owusu-0345b8264?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app">LinkedIn Profile</a></p>
+            </div>
+            <div class="contact-info-container">
+                <img src="./assets/tiktok logo.jpg" alt="TikTok icon" class="icon contact-icon">
+                <p><a href="https://www.tiktok.com/@amaboahenmaa0?_t=ZM-90K1OXO6Bg4&_r=1">@amaboahenmaa0</a></p>
+            </div>
+        </div>
+
+        <div class="contact-form-container fade-in-element">
+            <form class="contact-form" onsubmit="handleContactFormSubmit(event)">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="6" required></textarea>
+
+                <button type="submit" class="btn btn-color-1">Send</button>
+            </form>
+            <p id="thank-you-message" class="hidden">Thank you for your message! I'll get back to you soon.</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
